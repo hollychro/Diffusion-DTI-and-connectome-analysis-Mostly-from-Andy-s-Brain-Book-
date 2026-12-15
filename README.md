@@ -21,7 +21,7 @@ Information is in command line. This script remains unchanged from Andy's Brain 
 
 ------ 03 info ------
 The only requirement is to add the subject label. This is used to input the T1 file and to correctly name output file.
-Before running the whole script, check whether or not using the "mrtransform" helps or hinders coregistation
+Before running the whole script, check whether or not using the "mrtransform" helps or hinders coregistation.
 
 
 ------ 04 info ------
