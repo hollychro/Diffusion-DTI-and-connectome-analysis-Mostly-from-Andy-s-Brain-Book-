@@ -15,6 +15,8 @@ All files beyond #8 are outputs of fsl_anat. They do not need to be specified in
 
 "TotalReadoutTime" is gained from the AP .json file, labelled TotalReadoutTime. There is no unit conversion required.
 
+DTI analysis is done using only shells of: 0, 1000
+
 ------ 02 info ------
 Information is in command line. This script remains unchanged from Andy's Brain Book (https://andysbrainbook.readthedocs.io/en/latest/MRtrix/MRtrix_Course/MRtrix_09_Scripting.html).
 
